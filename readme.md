@@ -20,4 +20,7 @@
 - CMake / Makefile 构建
 - TCP 长连接 + 心跳检测（待完善）
 
+编译命令：g++ -std=c++17 -O2 -I. *.cpp -o server -lpthread
+启动http服务器：./server
+
 ### 项目结构
